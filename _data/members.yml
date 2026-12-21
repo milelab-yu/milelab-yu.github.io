@@ -34,6 +34,13 @@ en:
       interests: "AI, Medical Image, BCI"
       office: "Room 207, IT Building"
       joined: "2026-11-13"
+    - name: "도윤성"
+      role: "Undergraduate researcher"
+      photo: "/assets/img/people/do_yunseong.jpg"
+      email: "doyunseong0115@gmail.com"
+      interests: "LLM, VQA"
+      office: "Room 207, IT Building"
+      joined: "2026-12-10"
   alumni: []
 
 ko:
@@ -69,4 +76,11 @@ ko:
       interests: "AI, Medical Image, BCI"
       office: "IT관 207호"
       joined: "2026-11-13"
+    - name: "도윤성"
+      role: "학부연구원"
+      photo: "/assets/img/people/do_yunseong.jpg"
+      email: "doyunseong0115@gmail.com"
+      interests: "LLM, VQA"
+      office: "IT관 207호"
+      joined: "2026-12-10"
   alumni: []
